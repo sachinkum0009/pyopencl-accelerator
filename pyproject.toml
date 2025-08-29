@@ -1,0 +1,14 @@
+[project]
+name = "opencl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pre-commit>=4.3.0",
+    "pyopencl>=2025.2.6",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
